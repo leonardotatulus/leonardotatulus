@@ -1,27 +1,24 @@
-# 👨‍💻 Leonardo Tatulus | Portfolio & Services
+# Leonardo Tatulus | Portfolio & Services
 
-Welcome to the official repository of my personal portfolio and professional services website: **[leonardotatulus.com](https://leonardotatulus.com)**.
+Official repository for my personal portfolio and custom development services website: **[leonardotatulus.com](https://leonardotatulus.com)**.
 
-## 🚀 About Me
-I am a **Fullstack Web & Mobile Developer** based in Jakarta, Indonesia. I specialize in building robust, scalable enterprise applications and custom digital solutions for businesses.
+## About
+Fullstack and Mobile Software Engineer based in Indonesia, specializing in scalable enterprise platforms, custom web applications, and mobile applications.
 
-### 🛠️ Tech Stack
-- **Mobile Development**: Flutter, React Native, Android
-- **Backend**: Java Spring Boot, Laravel, Node.js
-- **Frontend**: React, Angular, Tailwind CSS
+### Core Tech Stack
+- **Frontend & Web**: Angular, Next.js, TypeScript, JavaScript, Tailwind CSS
+- **Backend & API**: Java Spring Boot, Node.js, Express, Laravel
+- **Mobile Development**: Flutter, Dart, React Native, SQLite / Drift
+- **Database & Cloud**: MySQL, Supabase, Firebase, Docker
 
-## 💼 Services Offered
-I help businesses automate their workflows and reach more customers through digital transformation:
-- **Custom Web Applications**: Management systems, dashboards, POS, and internal tools.
-- **Mobile Apps**: E-commerce, booking systems, and company apps.
-- **API & Integrations**: Payment gateways (Midtrans, dll), logistics, and maps.
+## Services
+- **Custom Web Applications**: Information systems, admin dashboards, internal business tools, and online stores.
+- **Mobile Applications**: Android and cross platform Flutter apps with offline support and Play Store publishing.
+- **API & Integrations**: Payment gateways (Midtrans), third party APIs, and cloud sync.
 
-🔗 **[Lihat Detail Jasa Pembuatan Website & Aplikasi Android](https://leonardotatulus.com/jasa-pembuatan.html)**
+Detail layanan dan estimasi harga: **[leonardotatulus.com/jasa-pembuatan.html](https://leonardotatulus.com/jasa-pembuatan.html)**
 
-## 📫 Contact & Links
-- **WhatsApp**: [Tanya/Konsultasi Proyek (Gratis)](https://wa.me/6281918100373)
-- **LinkedIn**: [Leonardo Tatulus](https://www.linkedin.com/in/leonardotatulus/)
+## Contact
 - **Website**: [leonardotatulus.com](https://leonardotatulus.com)
-
----
-*Hosted with ❤️ on GitHub Pages.*
+- **LinkedIn**: [linkedin.com/in/leonardotatulus](https://www.linkedin.com/in/leonardotatulus)
+- **WhatsApp**: [Konsultasi Proyek](https://wa.me/6281918100373)
