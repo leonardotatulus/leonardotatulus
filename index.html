@@ -7,15 +7,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
 
   <title>Leonardo Tatulus | Fullstack & Mobile Developer</title>
-  
-  <meta name="keywords" content="Leonardo Tatulus, Fullstack Developer, Mobile Developer, Flutter, React Native, Angular, Java Spring Boot, Laravel, Node.js, Freelance IT, Jasa Pembuatan Aplikasi" />
+
+  <meta name="keywords" content="Leonardo Tatulus, Fullstack Developer, Mobile Developer, Flutter, React Native, Angular, Java Spring Boot, Laravel, Node.js, Next.js, Freelance IT, Jasa Pembuatan Aplikasi" />
   <meta name="description" content="Portfolio of Leonardo Tatulus | Professional Fullstack & Mobile Developer experienced in building enterprise apps with Flutter, Angular, and Spring Boot." />
   <link rel="icon" type="image/jpeg" href="./assets/favicon.jpg" />
-  <meta name="theme-color" content="#36d1dc" />
+  <meta name="theme-color" content="#0b1121" />
 
   <link rel="canonical" href="https://leonardotatulus.com/" />
   <meta property="og:type" content="website" />
@@ -31,306 +32,362 @@
   <meta property="twitter:description" content="Professional Fullstack & Mobile Developer experienced in building enterprise apps with Flutter, Angular, and Spring Boot." />
   <meta property="twitter:image" content="https://leonardotatulus.com/assets/og-preview.png" />
 
-  <link rel="preload" as="style" href="./css/main.css?v=2.1" />
-  <link rel="stylesheet" href="./css/main.css?v=2.1" />
+  <link rel="preload" as="style" href="./css/main.css?v=3.0" />
+  <link rel="stylesheet" href="./css/main.css?v=3.0" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
     integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
   <script defer src="./javascript/scrollreveal.min.js"></script>
   <script defer type="text/javascript" src="./javascript/scrollveal.js"></script>
 
-
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '2973019166376412');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2973019166376412&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2973019166376412');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=2973019166376412&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
 </head>
 
 <body>
+  <!-- Navigasi utama -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="navbar__brand">
+        <span class="navbar__logo">LT</span>
+        <span>Leonardo Tatulus</span>
+      </a>
+
+      <nav class="navbar__links" id="navLinks" aria-label="Main navigation">
+        <a href="#about" class="navbar__link">About</a>
+        <a href="#skills" class="navbar__link">Skills</a>
+        <a href="#projects" class="navbar__link">Projects</a>
+        <a href="#contact" class="navbar__link">Contact</a>
+        <a href="jasa-pembuatan.html" class="navbar__cta">
+          Services &amp; Pricing <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </nav>
+
+      <button type="button" class="navbar__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Bagian Hero -->
   <div id="hero">
-    <!-- Glowing animated background blob -->
     <div class="hero-glow"></div>
-    <section class="container" style="position: relative; z-index: 2;">
-      <div class="hero-badge">
-        <i class="fa-solid fa-code"></i> Crafting Digital Experiences
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="hero-badge__dot"></span>
+            Fullstack &amp; Mobile Software Engineer
+          </div>
+          <h1 class="hero-title">
+            <span class="hero-title__greeting">Hi, my name is</span>
+            <span class="text-color-main name">Leonardo Tatulus</span>
+            <span class="hero-title__role">I'm a <span class="typing-text"></span><span class="cursor">|</span></span>
+          </h1>
+          <p class="hero-subtitle">
+            Software engineer with 4+ years of experience building scalable enterprise platforms, reliable web systems, and modern mobile applications.
+          </p>
+          <div class="hero-cta">
+            <a class="cta-btn cta-btn--hero" href="#projects">
+              View Projects <i class="fa-solid fa-arrow-down"></i>
+            </a>
+            <a class="cta-btn cta-btn--projects" href="jasa-pembuatan.html">
+              Services &amp; Pricing <i class="fa-solid fa-briefcase"></i>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Experience highlights">
+          <div class="hero-panel__header">
+            <div class="hero-panel__dots">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <span class="hero-panel__label">PROFILE OVERVIEW</span>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat__value">4+ Years</div>
+              <div class="hero-stat__desc">Production Software Engineering</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat__value">Enterprise</div>
+              <div class="hero-stat__desc">Secure &amp; Scalable Business Systems</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat__value">Fullstack</div>
+              <div class="hero-stat__desc">Web, API &amp; Cloud Architecture</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat__value">Mobile</div>
+              <div class="hero-stat__desc">Flutter &amp; React Native Apps</div>
+            </div>
+          </div>
+
+          <div class="hero-panel__stack">
+            <span>Angular</span>
+            <span>Spring Boot</span>
+            <span>Flutter</span>
+            <span>Next.js</span>
+            <span>Laravel</span>
+          </div>
+        </aside>
       </div>
-      <h1 class="hero-title">
-        <span>Hi, my name is</span>
-        <span class="text-color-main name">Leonardo Tatulus</span>
-        <span>I'm a <span class="typing-text"></span><span class="cursor">|</span></span>
-      </h1>
-      <p class="hero-cta">
-        <a class="cta-btn cta-btn--hero" href="#about">Get in touch <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i></a>
-      </p>
-    </section>
+    </div>
+
     <a href="#about" class="scroll-down-link" aria-label="scroll-down">
       <div class="scroll-down"></div>
     </a>
   </div>
+
+  <!-- Bagian About -->
   <section id="about">
     <div class="container">
-      <h2 class="section-title">About Me</h2>
-      <div class="row about-wrapper">
+      <div class="section-header">
+        <span class="section-eyebrow">Introduction</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-wrapper">
         <div class="about-wrapper__image">
           <div class="protected-image">
-            <div class="overlay"></div> <img src="./assets/profileleo.png" alt="Profile Image" width="450"
-              height="350" />
+            <img src="./assets/profileleo.png" alt="Leonardo Tatulus Profile Photo" width="484" height="516" />
           </div>
-
-          <script>
-            // Batasi proteksi klik kanan dan drag hanya pada area foto profil
-            const protectedImage = document.querySelector('.protected-image');
-            if (protectedImage) {
-              protectedImage.addEventListener('contextmenu', event => event.preventDefault());
-              protectedImage.addEventListener('dragstart', event => event.preventDefault());
-            }
-          </script>
         </div>
 
         <div class="about-wrapper__info">
-            <p class="about-wrapper__info-text">
-              I am currently working as a Fullstack Developer in the banking industry, where security and high performance are paramount. In this role, I actively develop and maintain mission critical applications using <strong>Angular</strong> and <strong>Java Spring Boot</strong>, while leveraging tools like <strong>GitLab, Jira, and Confluence</strong> for CI/CD and agile project management. Prior to this role, I spent several years developing enterprise grade systems for warehouse management, retail, and port logistics.
-            </p>
-            <p class="about-wrapper__info-text">
-              Bringing 4 years of comprehensive software engineering experience, my core expertise also includes crafting robust solutions using Flutter, React Native, Node.js, and SQL/NoSQL databases, frequently implementing secure offline first architectures for various environments. Beyond enterprise projects, I actively develop innovative independent applications such as community management platforms and personal finance tools utilizing modern tech stacks like Supabase, Firebase, and local databases (Drift/SQLite). I am committed to continuous learning and delivering high quality technology solutions that create tangible value for users and businesses alike.
-            </p>
-          <span class="about-wrapper__cta">
-            <a href="./cv/CV Leonardo Tatulus.pdf" class="cta-btn cta-btn--resume" download>View Resume</a>
-          </span>
+          <p class="about-wrapper__info-text">
+            I am a Fullstack and Mobile Developer with 4 years of experience designing, building, and maintaining reliable software for enterprise environments. My core focus is developing secure and scalable web and backend applications using <strong>Angular</strong> and <strong>Java Spring Boot</strong>, supported by structured CI/CD and agile workflows with <strong>GitLab, Jira, and Confluence</strong>. Across my career, I have delivered production systems for warehouse management, retail operations, and port logistics.
+          </p>
+          <p class="about-wrapper__info-text">
+            Beyond enterprise web platforms, I build custom solutions using <strong>Flutter, React Native, Next.js, Laravel, Node.js</strong>, and SQL or NoSQL databases, including offline first architectures for field and mobile use cases. Outside of enterprise projects, I also build independent products such as neighborhood management apps and personal finance tools utilizing Supabase, Firebase, and local SQLite storage with Drift.
+          </p>
+          <div class="about-wrapper__cta">
+            <a href="./cv/CV Leonardo Tatulus.pdf" class="cta-btn cta-btn--resume" download>
+              <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+            </a>
+            <a href="jasa-pembuatan.html" class="cta-btn cta-btn--projects">
+              <i class="fa-solid fa-layer-group"></i> Explore Services
+            </a>
+          </div>
         </div>
       </div>
     </div>
+  </section>
 
-    <section>
-      <div class="container">
-        <h2 class="section-title">Skills</h2>
-        <div style="display: flex; justify-content: center; width: 100%;">
-          <div class="about-box" data-tilt style="width: 100%; max-width: 900px; padding: 40px;">
-            <h3 class="about-box__title" style="text-align: center; margin-bottom: 30px; font-size: 1.5rem;"><i class="fa-solid fa-code"></i> Tech Stack & Tools</h3>
-            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin-bottom: 20px;">
-              <div class="skill-item"><i class="fa-brands fa-angular"></i><p>Angular</p></div>
-              <div class="skill-item"><i class="fa-brands fa-java"></i><p>Spring Boot</p></div>
-              <div class="skill-item"><i class="fa-brands fa-gitlab"></i><p>GitLab</p></div>
-              <div class="skill-item"><i class="fa-brands fa-jira"></i><p>Jira</p></div>
-              <div class="skill-item"><i class="fa-brands fa-confluence"></i><p>Confluence</p></div>
-              <div class="skill-item"><i class="fa-brands fa-js"></i><p>JavaScript</p></div>
-              <div class="skill-item"><i class="fa-solid fa-file-code"></i><p>TypeScript</p></div>
-              <div class="skill-item"><i class="fa-brands fa-react"></i><p>React Native</p></div>
-              <div class="skill-item"><i class="fa-solid fa-mobile-screen"></i><p>Flutter</p></div>
-              <div class="skill-item"><i class="fa-brands fa-node"></i><p>Node.js</p></div>
-              <div class="skill-item"><i class="fa-brands fa-laravel"></i><p>Laravel</p></div>
-              <div class="skill-item"><i class="fa-solid fa-database"></i><p>SQL / MySQL</p></div>
-              <div class="skill-item"><i class="fa-solid fa-server"></i><p>Supabase</p></div>
-              <div class="skill-item"><i class="fa-brands fa-android"></i><p>Android Studio</p></div>
-              <div class="skill-item"><i class="fa-solid fa-paper-plane"></i><p>Postman</p></div>
-              <div class="skill-item"><i class="fa-brands fa-git-alt"></i><p>Git</p></div>
-            </div>
+  <!-- Bagian Skills terkategori -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Capabilities</span>
+        <h2 class="section-title">Tech Stack &amp; Tools</h2>
+        <p class="section-subtitle">Technologies I use daily to architect, build, and ship reliable web and mobile systems.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-category">
+          <div class="skill-category__header">
+            <span class="skill-category__icon"><i class="fa-solid fa-desktop"></i></span>
+            <h3 class="skill-category__title">Frontend &amp; Web</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill"><i class="devicon-angularjs-plain colored"></i> Angular</span>
+            <span class="skill-pill"><i class="devicon-nextjs-plain icon-light"></i> Next.js</span>
+            <span class="skill-pill"><i class="devicon-typescript-plain colored"></i> TypeScript</span>
+            <span class="skill-pill"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+            <span class="skill-pill"><i class="devicon-tailwindcss-original colored"></i> Tailwind CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category__header">
+            <span class="skill-category__icon"><i class="fa-solid fa-server"></i></span>
+            <h3 class="skill-category__title">Backend &amp; API</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill"><i class="devicon-spring-original colored"></i> Spring Boot</span>
+            <span class="skill-pill"><i class="devicon-java-plain colored"></i> Java</span>
+            <span class="skill-pill"><i class="devicon-nodejs-plain colored"></i> Node.js</span>
+            <span class="skill-pill"><i class="devicon-express-original icon-light"></i> Express</span>
+            <span class="skill-pill"><i class="devicon-laravel-original colored"></i> Laravel</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category__header">
+            <span class="skill-category__icon"><i class="fa-solid fa-mobile-screen-button"></i></span>
+            <h3 class="skill-category__title">Mobile Development</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill"><i class="devicon-flutter-plain colored"></i> Flutter</span>
+            <span class="skill-pill"><i class="devicon-dart-plain colored"></i> Dart</span>
+            <span class="skill-pill"><i class="devicon-react-original colored"></i> React Native</span>
+            <span class="skill-pill"><i class="devicon-androidstudio-plain colored"></i> Android Studio</span>
+            <span class="skill-pill"><i class="devicon-sqlite-plain colored"></i> Drift / SQLite</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category__header">
+            <span class="skill-category__icon"><i class="fa-solid fa-database"></i></span>
+            <h3 class="skill-category__title">Database, Cloud &amp; Workflow</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill"><i class="devicon-mysql-original colored"></i> SQL / MySQL</span>
+            <span class="skill-pill"><i class="devicon-supabase-plain colored"></i> Supabase</span>
+            <span class="skill-pill"><i class="devicon-firebase-plain colored"></i> Firebase</span>
+            <span class="skill-pill"><i class="devicon-docker-plain colored"></i> Docker</span>
+            <span class="skill-pill"><i class="devicon-gitlab-plain colored"></i> GitLab</span>
+            <span class="skill-pill"><i class="devicon-git-plain colored"></i> Git</span>
+            <span class="skill-pill"><i class="devicon-jira-plain colored"></i> Jira</span>
+            <span class="skill-pill"><i class="devicon-confluence-plain colored"></i> Confluence</span>
+            <span class="skill-pill"><i class="devicon-postman-plain colored"></i> Postman</span>
           </div>
         </div>
       </div>
-    </section>
+    </div>
   </section>
+
+  <!-- Bagian Projects -->
   <section id="projects">
     <div class="container">
       <div class="project-wrapper">
-        <h2 class="section-title dark-blue-text">Professional Projects</h2>
+        <div class="section-header">
+          <span class="section-eyebrow">Enterprise Experience</span>
+          <h2 class="section-title">Professional Projects</h2>
+          <p class="section-subtitle">Production systems delivered for enterprise clients across logistics, mining, cosmetics, and retail industries.</p>
+        </div>
 
         <article class="row">
           <div class="project-wrapper__text">
-            <h3 class="project-wrapper__text-title">Cosmetics and Personal Care Industry</h3>
-            <h6 class="project-wrapper__text-title">Warehouse Management System</h6>
+            <div class="project-meta">
+              <span class="project-category-badge project-category-badge--nda">
+                <i class="fa-solid fa-lock"></i> Enterprise &middot; NDA
+              </span>
+            </div>
+            <h3 class="project-wrapper__text-title">Warehouse Management System</h3>
+            <p class="project-wrapper__subtitle">Cosmetics &amp; Personal Care Industry</p>
+            <div class="tech-chips">
+              <span class="tech-chip">Mobile App</span>
+              <span class="tech-chip">Barcode Scanner</span>
+              <span class="tech-chip">Inventory Sync</span>
+              <span class="tech-chip">SQL</span>
+            </div>
             <p class="project-wrapper__text-info">
-              Creating an application specifically designed to manage, control, and optimize warehouse operations. Its
-              main goal is to improve efficiency, accuracy, and visibility in storage and inventory management.
+              Built an enterprise application specifically designed to manage, control, and optimize warehouse operations. Its primary goal is to improve picking accuracy, storage visibility, and inbound/outbound inventory speed across warehouse zones.
             </p>
-            <div class="project-wrapper__text-btns" style="margin-top: 20px;">
-                <a href="javascript:openModal('Warehouse Management System', 'This is a confidential enterprise project designed to manage, control, and optimize warehouse operations. Please contact me via email for an in-depth case study and technical demonstration.')" class="cta-btn cta-btn--hero cta-btn--projects"><i class="fa-solid fa-lock"></i> Read Case Study</a>
+            <div class="project-wrapper__text-btns">
+              <a href="javascript:openModal('Warehouse Management System', 'This is a confidential enterprise project designed to manage, control, and optimize warehouse operations. Please contact me via email or WhatsApp for a detailed case study and technical overview.')" class="cta-btn cta-btn--projects">
+                <i class="fa-solid fa-lock"></i> Read Case Study
+              </a>
             </div>
           </div>
           <div class="project-wrapper__image">
-            <div class="thumbnail rounded">
-              <img src="./assets/wms.webp" class="img-fluid" alt="Dashboard interface of Warehouse Management System" width="1366" height="767" />
+            <div class="thumbnail thumbnail--nda rounded">
+              <span class="thumbnail__badge"><i class="fa-solid fa-shield-halved"></i> Confidential</span>
+              <img src="./assets/wms.webp" alt="Warehouse operations illustration for Warehouse Management System" loading="lazy" width="750" height="422" />
             </div>
           </div>
         </article>
 
         <article class="row">
           <div class="project-wrapper__text">
-            <h3 class="project-wrapper__text-title">Mining Industry</h3>
-            <h6 class="project-wrapper__text-title">PORT Management System</h6>
+            <div class="project-meta">
+              <span class="project-category-badge project-category-badge--nda">
+                <i class="fa-solid fa-lock"></i> Enterprise &middot; NDA
+              </span>
+            </div>
+            <h3 class="project-wrapper__text-title">PORT Management System</h3>
+            <p class="project-wrapper__subtitle">Mining Industry</p>
+            <div class="tech-chips">
+              <span class="tech-chip">Enterprise System</span>
+              <span class="tech-chip">Field Operations</span>
+              <span class="tech-chip">Offline Support</span>
+              <span class="tech-chip">Logistics API</span>
+            </div>
             <p class="project-wrapper__text-info">
-              Creating an application specifically designed to manage operations related to the shipping, storage, and
-              handling of coal at ports. This system helps optimize logistics processes and warehouse operations at coal
-              ports.
+              Developed a specialized operational platform to coordinate shipping, stockpiling, and coal handling workflows at industrial ports, improving operational transparency and logistics throughput.
             </p>
-            <div class="project-wrapper__text-btns" style="margin-top: 20px;">
-                <a href="javascript:openModal('PORT Management System', 'This is a highly confidential enterprise system for managing operations related to the shipping, storage, and handling of coal at ports. Please contact me directly for project details.')" class="cta-btn cta-btn--hero cta-btn--projects"><i class="fa-solid fa-lock"></i> Read Case Study</a>
+            <div class="project-wrapper__text-btns">
+              <a href="javascript:openModal('PORT Management System', 'This is a confidential enterprise system for managing operations related to shipping, storage, and handling of coal at ports. Please contact me directly for architecture and role details.')" class="cta-btn cta-btn--projects">
+                <i class="fa-solid fa-lock"></i> Read Case Study
+              </a>
             </div>
           </div>
           <div class="project-wrapper__image">
-            <div class="thumbnail rounded">
-              <img src="./assets/miningindustry.jpg" class="img-fluid" alt="Dashboard interface of PORT Management System for coal handling" width="1366" height="767" />
+            <div class="thumbnail thumbnail--nda rounded">
+              <span class="thumbnail__badge"><i class="fa-solid fa-shield-halved"></i> Confidential</span>
+              <img src="./assets/miningindustry.jpg" alt="Mining operations illustration for PORT Management System" loading="lazy" width="678" height="452" />
             </div>
           </div>
         </article>
 
         <article class="row">
           <div class="project-wrapper__text">
-            <h3 class="project-wrapper__text-title">Retail Industry</h3>
-            <h6 class="project-wrapper__text-title">Fixed Asset Opname</h6>
+            <div class="project-meta">
+              <span class="project-category-badge project-category-badge--nda">
+                <i class="fa-solid fa-lock"></i> Enterprise &middot; NDA
+              </span>
+            </div>
+            <h3 class="project-wrapper__text-title">Fixed Asset Opname</h3>
+            <p class="project-wrapper__subtitle">Retail Industry</p>
+            <div class="tech-chips">
+              <span class="tech-chip">Mobile App</span>
+              <span class="tech-chip">Asset Audit</span>
+              <span class="tech-chip">QR / Barcode</span>
+              <span class="tech-chip">SQL</span>
+            </div>
             <p class="project-wrapper__text-info">
-              Creating an application for recording and verifying fixed assets owned by a company. The purpose of fixed
-              asset opname is to ensure that the company's records of fixed assets correspond to the actual number of
-              assets, and to check the condition and location of the assets.
+              Created a mobile auditing application for recording and verifying corporate fixed assets across retail locations, ensuring financial records match physical asset counts, conditions, and branch locations.
             </p>
-            <div class="project-wrapper__text-btns" style="margin-top: 20px;">
-                <a href="javascript:openModal('Fixed Asset Opname', 'This enterprise application records and verifies fixed assets owned by a company. Due to NDA restrictions, full technical details are available upon request.')" class="cta-btn cta-btn--hero cta-btn--projects"><i class="fa-solid fa-lock"></i> Read Case Study</a>
+            <div class="project-wrapper__text-btns">
+              <a href="javascript:openModal('Fixed Asset Opname', 'This enterprise application records and verifies fixed assets across retail branches. Due to NDA restrictions, full technical details are available upon request.')" class="cta-btn cta-btn--projects">
+                <i class="fa-solid fa-lock"></i> Read Case Study
+              </a>
             </div>
           </div>
           <div class="project-wrapper__image">
-            <div class="thumbnail rounded">
-              <img src="./assets/retail.jpg" class="img-fluid" alt="Mobile UI of Fixed Asset Opname application" width="500" height="500" />
+            <div class="thumbnail thumbnail--nda rounded">
+              <span class="thumbnail__badge"><i class="fa-solid fa-shield-halved"></i> Confidential</span>
+              <img src="./assets/retail.jpg" alt="Retail environment illustration for Fixed Asset Opname" loading="lazy" width="678" height="452" />
             </div>
           </div>
         </article>
       </div>
+
       <div class="project-wrapper">
-        <h2 class="section-title dark-blue-text">Freelance & Personal Projects</h2>
+        <div class="section-header">
+          <span class="section-eyebrow">Selected Works</span>
+          <h2 class="section-title">Freelance &amp; Personal Projects</h2>
+          <p class="section-subtitle">Web platforms and mobile applications built from initial architecture through production deployment.</p>
+        </div>
 
-        <!-- Each .row is a project -->
+        <!-- Proyek Traviana -->
         <article class="row">
           <div class="project-wrapper__text">
-            <h3 class="project-wrapper__text-title">Airport Industry</h3>
-            <h6 class="project-wrapper__text-title">Loyalty Program</h6>
-            <p class="project-wrapper__text-info">
-              The airport loyalty program is an initiative designed to reward passengers or loyal users of airport
-              services. This
-              program aims to enhance customer satisfaction, encourage repeat visits, and strengthen the relationship
-              between
-              customers and the airport or its partners. In this program, every purchase made at the airport will earn
-              points that can
-              be exchanged for specific rewards.
-            </p>
-            <!-- <div class="project-wrapper__text-btns">
-                <a href="#" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--hero cta-btn--projects">See
-                  Live</a>
-                <a href="#" target="_blank" class="cta-btn text-color-main">Source Code</a>
-              </div> -->
-          </div>
-
-          <div class="project-wrapper__image">
-            <!-- <a href="#" target="_blank" rel="noopener noreferrer"> -->
-            <div class="thumbnail rounded">
-              <img src="./assets/eatshopfly.png" class="img-fluid" alt="Project Image" width="1366" height="767" />
+            <div class="project-meta">
+              <span class="project-category-badge">Web Platform</span>
             </div>
-            <!-- </a> -->
-          </div>
-        </article>
-
-        <article class="row">
-          <div class="project-wrapper__text">
-            <h3 class="project-wrapper__text-title">Community Management</h3>
-            <h6 class="project-wrapper__text-title">WargaHub</h6>
-            <div style="margin-bottom: 15px;">
-              <span class="tech-chip">Flutter</span>
-              <span class="tech-chip">Dart</span>
-              <span class="tech-chip">Cloud Firestore</span>
-              <span class="tech-chip">NoSQL</span>
-            </div>
-            <p class="project-wrapper__text-info">
-              Developed a community management application built with Flutter. WargaHub is designed to facilitate
-              communication,
-              manage residential administrative tasks, and foster a connected neighborhood environment.
-            </p>
-            <div class="project-wrapper__text-btns" style="margin-top: 20px;">
-                <a href="javascript:openModal('WargaHub — Live Demo', 'A video walkthrough for WargaHub is currently being prepared. Feel free to contact me directly for a live demonstration and technical overview.')" class="cta-btn cta-btn--hero cta-btn--projects"><i class="fa-solid fa-circle-info"></i> Request Demo</a>
-            </div>
-          </div>
-
-          <div class="project-wrapper__image">
-            <div class="thumbnail rounded">
-              <img src="./assets/wargahub.png" class="img-fluid" alt="WargaHub Application" width="1366" height="767" />
-            </div>
-          </div>
-        </article>
-        <!-- /END Project -->
-
-        <!-- Project AdaBudget -->
-        <article class="row">
-          <div class="project-wrapper__text">
-            <h3 class="project-wrapper__text-title">Personal Finance</h3>
-            <h6 class="project-wrapper__text-title">AdaBudget</h6>
-            <div style="margin-bottom: 15px;">
-              <span class="tech-chip">Flutter</span>
-              <span class="tech-chip">Drift (SQLite)</span>
-              <span class="tech-chip">Supabase</span>
-              <span class="tech-chip">Offline First</span>
-            </div>
-            <p class="project-wrapper__text-info">
-              An offline first personal finance application that guarantees user data privacy by storing data locally on the device (via SQLite).
-              It seamlessly synchronizes with a cloud backend (Supabase) in the background to prevent data loss. Features include budgeting, expense tracking, and real time dashboard analytics.
-            </p>
-            <div class="project-wrapper__text-btns" style="margin-top: 20px;">
-                <a href="javascript:openModal('AdaBudget — Live Demo', 'A video walkthrough for AdaBudget is currently being prepared. Feel free to contact me directly for a live demonstration and technical overview.')" class="cta-btn cta-btn--hero cta-btn--projects"><i class="fa-solid fa-circle-info"></i> Request Demo</a>
-            </div>
-          </div>
-
-          <div class="project-wrapper__image">
-            <div class="thumbnail rounded">
-              <!-- Ganti gambar ini dengan screenshot AdaBudget asli milik Anda -->
-              <img src="./assets/AdaBudget.jpeg" class="img-fluid" alt="AdaBudget Application" width="1366" height="767" style="background: #eef2f3; padding: 20px; box-sizing: border-box;" />
-            </div>
-          </div>
-        </article>
-        <!-- /END Project AdaBudget -->
-
-        <!-- Project OnlineShop -->
-        <article class="row">
-          <div class="project-wrapper__text">
-            <h3 class="project-wrapper__text-title">E-Commerce Platform</h3>
-            <h6 class="project-wrapper__text-title">OnlineShop</h6>
-            <div style="margin-bottom: 15px;">
-              <span class="tech-chip">Laravel 10</span>
-              <span class="tech-chip">Filament v3</span>
-              <span class="tech-chip">Livewire</span>
-              <span class="tech-chip">Midtrans</span>
-            </div>
-            <p class="project-wrapper__text-info">
-              A comprehensive e-commerce platform built with Laravel. It features seamless payment integration via Midtrans, a dynamic shopping cart, and an elegant administrative dashboard using Filament for managing products, orders, and role-based access control.
-            </p>
-            <div class="project-wrapper__text-btns" style="margin-top: 20px;">
-                <a href="https://youtu.be/hA_w4fBx-oU" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--hero cta-btn--projects"><i class="fa-solid fa-play"></i> Watch Video Demo</a>
-            </div>
-          </div>
-
-          <div class="project-wrapper__image">
-            <div class="thumbnail rounded">
-              <!-- Replace this image with your actual OnlineShop screenshot -->
-              <img src="./assets/onlineshop.png" class="img-fluid" alt="OnlineShop Application" width="1366" height="767" style="background: #eef2f3; padding: 20px; box-sizing: border-box;" />
-            </div>
-          </div>
-        </article>
-        <!-- /END Project OnlineShop -->
-
-        <!-- Project Traviana -->
-        <article class="row">
-          <div class="project-wrapper__text">
-            <h3 class="project-wrapper__text-title">Full-Stack Travel Agency</h3>
-            <h6 class="project-wrapper__text-title">Traviana</h6>
-            <div style="margin-bottom: 15px; display: flex; flex-wrap: wrap; gap: 5px;">
+            <h3 class="project-wrapper__text-title">Traviana</h3>
+            <p class="project-wrapper__subtitle">Fullstack Travel Agency Platform</p>
+            <div class="tech-chips">
               <span class="tech-chip">Next.js</span>
               <span class="tech-chip">TypeScript</span>
               <span class="tech-chip">Tailwind CSS</span>
@@ -341,136 +398,359 @@ src="https://www.facebook.com/tr?id=2973019166376412&ev=PageView&noscript=1"
               <span class="tech-chip">Docker</span>
             </div>
             <p class="project-wrapper__text-info">
-              A modern full-stack travel booking platform and agency system engineered for high-conversion UI/UX and a robust backend architecture. 
+              A modern travel booking platform and agency management system built with clean UI/UX and a scalable backend architecture.
             </p>
-            <ul style="font-size: 1.4rem; color: #666; margin-bottom: 15px; padding-left: 20px; line-height: 1.6;">
-              <li><strong>Dynamic Booking:</strong> Dual-architecture supporting "Open Trip" (locked dates) and "Private Trip" (flexible dates).</li>
-              <li><strong>Airbnb-style Detail:</strong> Highly interactive layout with dynamic itinerary and advanced Guest Selector popover.</li>
-              <li><strong>Glassmorphism CMS:</strong> Elegant dashboard with full CRUD operations and automated discount logic.</li>
-              <li><strong>Granular RBAC:</strong> Advanced role-based access control for modular Read, Create, Update, Delete permissions.</li>
+            <ul class="project-highlights">
+              <li><strong>Dynamic Booking:</strong> Supports both Open Trip with fixed schedules and Private Trip with flexible dates.</li>
+              <li><strong>Interactive Trip Detail:</strong> Dynamic itinerary breakdown paired with an intuitive Guest Selector popover.</li>
+              <li><strong>Admin CMS Dashboard:</strong> Complete CRUD management with automated discount logic.</li>
+              <li><strong>Granular RBAC:</strong> Role based access control for modular Create, Read, Update, and Delete permissions.</li>
             </ul>
-            <div class="project-wrapper__text-btns" style="margin-top: 20px;">
-              <a href="https://youtu.be/3QBYptd8ZM4" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--hero cta-btn--projects"><i class="fa-solid fa-play"></i> Watch Video Demo</a>
+            <div class="project-wrapper__text-btns">
+              <a href="https://youtu.be/3QBYptd8ZM4" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--projects">
+                <i class="fa-solid fa-play"></i> Watch Video Demo
+              </a>
             </div>
           </div>
 
           <div class="project-wrapper__image">
-            <div class="thumbnail rounded">
-              <img src="./assets/traviana.png" class="img-fluid" alt="Traviana Application" width="1366" height="767" style="background: #eef2f3; padding: 20px; box-sizing: border-box;" />
+            <div class="mockup-browser rounded">
+              <div class="mockup-browser__bar">
+                <div class="mockup-browser__dots"><span></span><span></span><span></span></div>
+                <div class="mockup-browser__url">traviana.app</div>
+              </div>
+              <div class="mockup-browser__body">
+                <img src="./assets/traviana-clean.webp" alt="Traviana Travel Booking Web Interface" loading="lazy" width="1012" height="486" />
+              </div>
             </div>
           </div>
         </article>
-        <!-- /END Project Traviana -->
 
+        <!-- Proyek OnlineShop -->
+        <article class="row">
+          <div class="project-wrapper__text">
+            <div class="project-meta">
+              <span class="project-category-badge">Online Store</span>
+            </div>
+            <h3 class="project-wrapper__text-title">OnlineShop</h3>
+            <p class="project-wrapper__subtitle">Web Store &amp; Admin Platform</p>
+            <div class="tech-chips">
+              <span class="tech-chip">Laravel 10</span>
+              <span class="tech-chip">Filament v3</span>
+              <span class="tech-chip">Livewire</span>
+              <span class="tech-chip">Midtrans</span>
+            </div>
+            <p class="project-wrapper__text-info">
+              A complete online store platform built with Laravel. Features automated payment gateway integration via Midtrans, a responsive shopping cart flow, and a Filament admin panel for managing catalog, orders, and access permissions.
+            </p>
+            <div class="project-wrapper__text-btns">
+              <a href="https://youtu.be/hA_w4fBx-oU" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--projects">
+                <i class="fa-solid fa-play"></i> Watch Video Demo
+              </a>
+            </div>
+          </div>
 
-        <!-- /END Project -->
+          <div class="project-wrapper__image">
+            <div class="mockup-browser rounded">
+              <div class="mockup-browser__bar">
+                <div class="mockup-browser__dots"><span></span><span></span><span></span></div>
+                <div class="mockup-browser__url">onlineshop.app</div>
+              </div>
+              <div class="mockup-browser__body">
+                <img src="./assets/onlineshop-clean.webp" alt="OnlineShop Web Storefront" loading="lazy" width="1900" height="913" />
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyek WargaHub -->
+        <article class="row">
+          <div class="project-wrapper__text">
+            <div class="project-meta">
+              <span class="project-category-badge">Mobile App</span>
+            </div>
+            <h3 class="project-wrapper__text-title">WargaHub</h3>
+            <p class="project-wrapper__subtitle">Community Management Application</p>
+            <div class="tech-chips">
+              <span class="tech-chip">Flutter</span>
+              <span class="tech-chip">Dart</span>
+              <span class="tech-chip">Cloud Firestore</span>
+              <span class="tech-chip">Firebase Auth</span>
+            </div>
+            <p class="project-wrapper__text-info">
+              Developed a neighborhood and RT/RW community management application with Flutter. WargaHub simplifies resident verification, neighborhood announcements, community dues tracking (Kas RT), QR code validation, and resident reports in one app.
+            </p>
+            <div class="project-wrapper__text-btns">
+              <a href="javascript:openModal('WargaHub Live Demo', 'A video walkthrough for WargaHub is currently being prepared. Feel free to contact me directly via email or WhatsApp for a live demonstration and technical overview.')" class="cta-btn cta-btn--projects">
+                <i class="fa-solid fa-circle-info"></i> Request Demo
+              </a>
+            </div>
+          </div>
+
+          <div class="project-wrapper__image">
+            <div class="mockup-stage rounded">
+              <div class="phone-frame">
+                <div class="phone-frame__notch"></div>
+                <div class="phone-frame__screen">
+                  <img src="./assets/wargahub-login.webp" alt="WargaHub Login Screen" loading="lazy" width="719" height="1446" />
+                </div>
+              </div>
+              <div class="phone-frame phone-frame--offset">
+                <div class="phone-frame__notch"></div>
+                <div class="phone-frame__screen">
+                  <img src="./assets/wargahub-home.webp" alt="WargaHub RT Dashboard Screen" loading="lazy" width="719" height="1446" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyek AdaBudget -->
+        <article class="row">
+          <div class="project-wrapper__text">
+            <div class="project-meta">
+              <span class="project-category-badge">Mobile App</span>
+            </div>
+            <h3 class="project-wrapper__text-title">AdaBudget</h3>
+            <p class="project-wrapper__subtitle">Offline First Personal Finance App</p>
+            <div class="tech-chips">
+              <span class="tech-chip">Flutter</span>
+              <span class="tech-chip">Drift (SQLite)</span>
+              <span class="tech-chip">Supabase</span>
+              <span class="tech-chip">Offline First</span>
+            </div>
+            <p class="project-wrapper__text-info">
+              An offline first personal finance application focused on speed and data privacy by storing records locally via SQLite (Drift), while syncing with Supabase in the background. Includes wallet and bank tracking, budgeting, and spending analytics.
+            </p>
+            <div class="project-wrapper__text-btns">
+              <a href="javascript:openModal('AdaBudget Live Demo', 'A video walkthrough for AdaBudget is currently being prepared. Feel free to contact me directly via email or WhatsApp for a live demonstration and technical overview.')" class="cta-btn cta-btn--projects">
+                <i class="fa-solid fa-circle-info"></i> Request Demo
+              </a>
+            </div>
+          </div>
+
+          <div class="project-wrapper__image">
+            <div class="mockup-stage rounded">
+              <div class="phone-frame phone-frame--single">
+                <div class="phone-frame__notch"></div>
+                <div class="phone-frame__screen">
+                  <img src="./assets/adabudget-clean.webp" alt="AdaBudget Personal Finance App Dashboard" loading="lazy" width="738" height="1452" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyek Airport Loyalty Program -->
+        <article class="row">
+          <div class="project-wrapper__text">
+            <div class="project-meta">
+              <span class="project-category-badge">Freelance &middot; Web App</span>
+            </div>
+            <h3 class="project-wrapper__text-title">Eat Shop Fly</h3>
+            <p class="project-wrapper__subtitle">Airport Loyalty Program</p>
+            <div class="tech-chips">
+              <span class="tech-chip">Web Application</span>
+              <span class="tech-chip">Loyalty &amp; Points</span>
+              <span class="tech-chip">Receipt Validation</span>
+              <span class="tech-chip">REST API</span>
+            </div>
+            <p class="project-wrapper__text-info">
+              A customer loyalty platform built for airport retail partners. Passengers earn reward points for every qualifying purchase across airport tenants, driving repeat engagement and redemptions for periodic grand prizes.
+            </p>
+          </div>
+
+          <div class="project-wrapper__image">
+            <div class="mockup-browser rounded">
+              <div class="mockup-browser__bar">
+                <div class="mockup-browser__dots"><span></span><span></span><span></span></div>
+                <div class="mockup-browser__url">eatshopfly.id</div>
+              </div>
+              <div class="mockup-browser__body">
+                <img src="./assets/eatshopfly-clean.webp" alt="Eat Shop Fly Airport Loyalty Program Landing Page" loading="lazy" width="1902" height="944" />
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
+  <!-- Banner CTA ke halaman jasa -->
+  <section id="services-cta">
+    <div class="container">
+      <div class="services-banner">
+        <div class="services-banner__content">
+          <span class="section-eyebrow">Custom Development Services</span>
+          <h2 class="services-banner__title">Need a Custom Website or Mobile App for Your Business?</h2>
+          <p class="services-banner__text">
+            From internal business systems and online stores to Android and mobile applications. Check transparent starting packages or discuss your project directly.
+          </p>
+        </div>
+        <div class="services-banner__actions">
+          <a href="jasa-pembuatan.html" class="cta-btn cta-btn--hero">
+            View Services &amp; Pricing <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="https://wa.me/6281918100373?text=Halo%20Leonardo,%20saya%20melihat%20portofolio%20Anda%20dan%20tertarik%20diskusi%20pembuatan%20website%2Faplikasi." target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--resume" onclick="trackContact('WhatsApp - Portfolio Services Banner')">
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- Bagian Contact & Footer -->
   <section id="contact">
     <div class="container">
       <a href="#hero" class="back-to-top" aria-label="go back to top">
         <i class="fa fa-angle-up fa-2x" aria-hidden="true"></i>
       </a>
-      <h2 class="section-title">Contact</h2>
+      <div class="section-header" style="margin-bottom: 2rem;">
+        <span class="section-eyebrow">Get In Touch</span>
+        <h2 class="section-title">Contact</h2>
+      </div>
 
       <div class="social-links">
         <a href="mailto:leonardotatulus04@gmail.com?subject=Ketertarikan%20Pembuatan%20Aplikasi%20%2F%20Website&body=Halo%20Mas%20Leo%2C%0D%0A%0D%0ASaya%20tertarik%20untuk%20berdiskusi%20mengenai%20jasa%20pembuatan%20website%2Faplikasi%20untuk%20bisnis%20saya.%0D%0ABerikut%20detail%20singkatnya%3A%0D%0A-%20Nama%3A%20%0D%0A-%20Perusahaan%2FBisnis%3A%20%0D%0A-%20Kebutuhan%20%28Web%2FMobile%29%3A%20%0D%0A-%20Deskripsi%20Singkat%20Project%3A%20%0D%0A%0D%0AMohon%20info%20untuk%20jadwal%20diskusi%20lebih%20lanjut.%0D%0ATerima%20kasih." aria-label="email" onclick="trackContact('Email - Portfolio Footer')">
-          <i class="fa-solid fa-envelope fa-2x"></i>
+          <i class="fa-solid fa-envelope"></i>
         </a>
 
         <a href="https://www.instagram.com/leonardotatulus.dev/" target="_blank" rel="noopener noreferrer"
           aria-label="instagram">
-          <i class="fa-brands fa-instagram fa-2x"></i>
+          <i class="fa-brands fa-instagram"></i>
         </a>
 
         <a href="https://www.linkedin.com/in/leonardotatulus" target="_blank" rel="noopener noreferrer"
           aria-label="linkedin">
-          <i class="fa-brands fa-linkedin fa-2x"></i>
+          <i class="fa-brands fa-linkedin"></i>
         </a>
 
         <a href="https://wa.me/6281918100373" target="_blank" rel="noopener noreferrer" aria-label="whatsapp" onclick="trackContact('WhatsApp - Portfolio Footer')">
-          <i class="fa-brands fa-whatsapp fa-2x"></i>
+          <i class="fa-brands fa-whatsapp"></i>
         </a>
       </div>
+
       <hr class="footer-divider" />
       <p class="footer__text">
-        &copy; <span id="year"></span> - Leonardo Tatulus
+        &copy; <span id="year"></span> Leonardo Tatulus. All rights reserved.
       </p>
+      <div class="footer__links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="jasa-pembuatan.html">Services &amp; Pricing</a>
+      </div>
     </div>
   </section>
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
 
-    function trackContact(source) {
-      if (typeof fbq === 'function') {
-        fbq('track', 'Contact', { content_name: source });
-      }
-    }
-  </script>
-  <!-- Animasi Tilt -->
-  <script src="./javascript/vanilla-tilt.min.js"></script>
-  <script type="text/javascript" src="./javascript/valtilt.js"></script>
-  <script>
-    // Typing Animation for Hero
-    const words = ["Fullstack Developer.", "Mobile Developer."];
-    let i = 0;
-    let timer;
-    const typingText = document.querySelector(".typing-text");
-
-    function typeEffect() {
-      if(!typingText) return;
-      let word = words[i].split("");
-      var loopTyping = function() {
-        if (word.length > 0) {
-          typingText.innerHTML += word.shift();
-        } else {
-          setTimeout(deletingEffect, 2500);
-          return false;
-        }
-        timer = setTimeout(loopTyping, 120);
-      };
-      loopTyping();
-    }
-
-    function deletingEffect() {
-      let word = words[i].split("");
-      var loopDeleting = function() {
-        if (word.length > 0) {
-          word.pop();
-          typingText.innerHTML = word.join("");
-        } else {
-          if (words.length > (i + 1)) {
-            i++;
-          } else {
-            i = 0;
-          }
-          typeEffect();
-          return false;
-        }
-        timer = setTimeout(loopDeleting, 60);
-      };
-      loopDeleting();
-    }
-    
-    // Start typing
-    typeEffect();
-  </script>
-
-  <!-- MODAL SYSTEM HTML -->
+  <!-- Modal Case Study & Demo -->
   <div class="modal-overlay" id="projectModal" onclick="closeModal(event)">
     <div class="modal-content" onclick="event.stopPropagation()">
       <i class="fa-solid fa-xmark modal-close" onclick="closeModal()"></i>
       <i class="fa-solid fa-shield-halved modal-icon"></i>
       <h3 class="modal-title" id="modalTitle">Project Title</h3>
       <p class="modal-text" id="modalDesc">Project Description</p>
-      <a href="mailto:leonardotatulus04@gmail.com?subject=Ketertarikan%20Pembuatan%20Aplikasi%20%2F%20Website&body=Halo%20Mas%20Leo%2C%0D%0A%0D%0ASaya%20tertarik%20untuk%20berdiskusi%20mengenai%20jasa%20pembuatan%20website%2Faplikasi%20untuk%20bisnis%20saya.%0D%0ABerikut%20detail%20singkatnya%3A%0D%0A-%20Nama%3A%20%0D%0A-%20Perusahaan%2FBisnis%3A%20%0D%0A-%20Kebutuhan%20%28Web%2FMobile%29%3A%20%0D%0A-%20Deskripsi%20Singkat%20Project%3A%20%0D%0A%0D%0AMohon%20info%20untuk%20jadwal%20diskusi%20lebih%20lanjut.%0D%0ATerima%20kasih." class="cta-btn cta-btn--hero" onclick="trackContact('Email - Modal Case Study')">Contact Me</a>
+      <div class="modal-actions">
+        <a href="mailto:leonardotatulus04@gmail.com?subject=Ketertarikan%20Pembuatan%20Aplikasi%20%2F%20Website&body=Halo%20Mas%20Leo%2C%0D%0A%0D%0ASaya%20tertarik%20untuk%20berdiskusi%20mengenai%20jasa%20pembuatan%20website%2Faplikasi%20untuk%20bisnis%20saya.%0D%0ABerikut%20detail%20singkatnya%3A%0D%0A-%20Nama%3A%20%0D%0A-%20Perusahaan%2FBisnis%3A%20%0D%0A-%20Kebutuhan%20%28Web%2FMobile%29%3A%20%0D%0A-%20Deskripsi%20Singkat%20Project%3A%20%0D%0A%0D%0AMohon%20info%20untuk%20jadwal%20diskusi%20lebih%20lanjut.%0D%0ATerima%20kasih." class="cta-btn cta-btn--hero" onclick="trackContact('Email - Modal Case Study')">
+          <i class="fa-solid fa-envelope"></i> Email Me
+        </a>
+        <a href="https://wa.me/6281918100373?text=Halo%20Leonardo,%20saya%20tertarik%20melihat%20demo%20dan%20detail%20project%20di%20portofolio%20Anda." target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--projects" onclick="trackContact('WhatsApp - Modal Case Study')">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+      </div>
     </div>
   </div>
 
+  <!-- Animasi Tilt -->
+  <script src="./javascript/vanilla-tilt.min.js"></script>
+  <script type="text/javascript" src="./javascript/valtilt.js"></script>
+
   <script>
+    // Tahun footer dinamis
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Tracking event Meta Pixel
+    function trackContact(source) {
+      if (typeof fbq === 'function') {
+        fbq('track', 'Contact', { content_name: source });
+      }
+    }
+
+    // Batasi proteksi klik kanan dan drag hanya pada area foto profil
+    const protectedImage = document.querySelector('.protected-image');
+    if (protectedImage) {
+      protectedImage.addEventListener('contextmenu', event => event.preventDefault());
+      protectedImage.addEventListener('dragstart', event => event.preventDefault());
+    }
+
+    // Toggle menu mobile dan efek scroll navbar
+    const navbar = document.getElementById('navbar');
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 24) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    if (navToggle && navLinks) {
+      navToggle.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('open');
+        navToggle.setAttribute('aria-expanded', String(isOpen));
+        navToggle.innerHTML = isOpen
+          ? '<i class="fa-solid fa-xmark"></i>'
+          : '<i class="fa-solid fa-bars"></i>';
+      });
+
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('open');
+          navToggle.setAttribute('aria-expanded', 'false');
+          navToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+        });
+      });
+    }
+
+    // Animasi teks mengetik pada Hero
+    const words = ["Fullstack Developer.", "Mobile Developer.", "Software Engineer."];
+    let wordIndex = 0;
+    const typingText = document.querySelector(".typing-text");
+
+    function typeEffect() {
+      if (!typingText) return;
+      let chars = words[wordIndex].split("");
+      const loopTyping = function () {
+        if (chars.length > 0) {
+          typingText.innerHTML += chars.shift();
+          setTimeout(loopTyping, 100);
+        } else {
+          setTimeout(deletingEffect, 2200);
+        }
+      };
+      loopTyping();
+    }
+
+    function deletingEffect() {
+      let chars = words[wordIndex].split("");
+      const loopDeleting = function () {
+        if (chars.length > 0) {
+          chars.pop();
+          typingText.innerHTML = chars.join("");
+          setTimeout(loopDeleting, 55);
+        } else {
+          wordIndex = (wordIndex + 1) % words.length;
+          typeEffect();
+        }
+      };
+      loopDeleting();
+    }
+
+    typeEffect();
+
+    // Pengaturan modal detail proyek
     function openModal(title, desc) {
       document.getElementById('modalTitle').innerText = title;
       document.getElementById('modalDesc').innerText = desc;

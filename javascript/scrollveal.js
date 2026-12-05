@@ -2,69 +2,70 @@ const defaultProps = {
   easing: "cubic-bezier(0.5, 0, 0, 1)",
   distance: "24px",
   origin: "bottom",
-  duration: 600,
+  duration: 550,
   desktop: true,
   mobile: true,
 };
-// Hero Section
-ScrollReveal().reveal(".hero-title", {
+
+// Bagian Hero
+ScrollReveal().reveal(".hero-content", {
   ...defaultProps,
-  delay: 100,
+  delay: 80,
   origin: window.innerWidth > 768 ? "left" : "bottom",
 });
-ScrollReveal().reveal(".name", {
+ScrollReveal().reveal(".hero-panel", {
   ...defaultProps,
-  distance: "0px",
-  delay: 200,
-  scale: 0.96,
-});
-ScrollReveal().reveal(".hero-cta", {
-  ...defaultProps,
-  delay: 300,
-  origin: window.innerWidth > 768 ? "left" : "bottom",
+  delay: 180,
+  origin: window.innerWidth > 768 ? "right" : "bottom",
 });
 ScrollReveal().reveal(".scroll-down-link", {
   ...defaultProps,
-  delay: 450,
+  delay: 350,
   origin: "top",
 });
 
-/* About Section */
-ScrollReveal().reveal(".section-title", {
+// Bagian About & Skills
+ScrollReveal().reveal(".section-header", {
   ...defaultProps,
-  delay: 150,
-  distance: "0px",
+  delay: 100,
+  distance: "16px",
 });
 ScrollReveal().reveal(".about-wrapper__image", {
   ...defaultProps,
-  delay: 200,
-  scale: 0.94,
+  delay: 150,
+  scale: 0.95,
 });
-
 ScrollReveal().reveal(".about-wrapper__info", {
   ...defaultProps,
-  delay: 250,
-  distance: "40px",
-  origin: window.innerWidth > 768 ? "left" : "bottom",
+  delay: 200,
+  origin: window.innerWidth > 768 ? "right" : "bottom",
+});
+ScrollReveal().reveal(".skill-category", {
+  ...defaultProps,
+  delay: 120,
+  interval: 90,
 });
 
-/* Projects Section */
+// Bagian Projects
 ScrollReveal().reveal(".project-wrapper__text", {
   ...defaultProps,
-  delay: 150,
+  delay: 120,
   origin: window.innerWidth > 768 ? "left" : "bottom",
 });
-
 ScrollReveal().reveal(".project-wrapper__image", {
   ...defaultProps,
-  delay: 200,
-  scale: 0.95,
+  delay: 180,
+  scale: 0.96,
   origin: window.innerWidth > 768 ? "right" : "bottom",
 });
 
-/* Contact Section */
+// Bagian Services Banner & Contact
+ScrollReveal().reveal(".services-banner", {
+  ...defaultProps,
+  delay: 120,
+});
 ScrollReveal().reveal(".social-links a", {
   ...defaultProps,
-  delay: 150,
-  interval: 80,
+  delay: 120,
+  interval: 70,
 });
