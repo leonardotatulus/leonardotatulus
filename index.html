@@ -17,34 +17,27 @@
   <link rel="icon" type="image/jpeg" href="./assets/favicon.jpg" />
   <meta name="theme-color" content="#36d1dc" />
 
+  <link rel="canonical" href="https://leonardotatulus.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://leonardotatulus.com/" />
   <meta property="og:title" content="Leonardo Tatulus | Fullstack & Mobile Developer" />
-  <meta property="og:description" content="Professional Fullstack & Mobile Developer experienced in building enterprise and freelance applications." />
-  <meta property="og:image" content="https://leonardotatulus.com/assets/portoleo.png" />
+  <meta property="og:description" content="Professional Fullstack & Mobile Developer experienced in building enterprise apps with Flutter, Angular, and Spring Boot." />
+  <meta property="og:image" content="https://leonardotatulus.com/assets/og-preview.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="twitter:card" content="summary_large_image" />
   <meta property="twitter:url" content="https://leonardotatulus.com/" />
   <meta property="twitter:title" content="Leonardo Tatulus | Fullstack & Mobile Developer" />
-  <meta property="twitter:description" content="Hello, I'm Leo and this is my portfolio" />
-  <meta property="twitter:image" content="https://leonardotatulus.com/assets/portoleo.png" />
+  <meta property="twitter:description" content="Professional Fullstack & Mobile Developer experienced in building enterprise apps with Flutter, Angular, and Spring Boot." />
+  <meta property="twitter:image" content="https://leonardotatulus.com/assets/og-preview.png" />
 
-  <link rel="preload" as="style" href="./css/main.css?v=2.0" />
-  <link rel="stylesheet" href="./css/main.css?v=2.0" />
+  <link rel="preload" as="style" href="./css/main.css?v=2.1" />
+  <link rel="stylesheet" href="./css/main.css?v=2.1" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
     integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
   <script defer src="./javascript/scrollreveal.min.js"></script>
   <script defer type="text/javascript" src="./javascript/scrollveal.js"></script>
-
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-122228201-4"></script>
-  <script>
-    window.dataLayer = window.dataLayer || []
-    function gtag() {
-      dataLayer.push(arguments)
-    }
-    gtag("js", new Date())
-    gtag("config", "UA-122228201-4")
-  </script>
 
 
 <!-- Meta Pixel Code -->
@@ -98,10 +91,12 @@ src="https://www.facebook.com/tr?id=2973019166376412&ev=PageView&noscript=1"
           </div>
 
           <script>
-            // JavaScript untuk mencegah klik kanan dan drag-and-drop
-            document.addEventListener('contextmenu', event => event.preventDefault());
-            document.addEventListener('dragstart', event => event.preventDefault());
-            document.querySelector('.protected-image img').addEventListener('mousedown', event => event.preventDefault());
+            // Batasi proteksi klik kanan dan drag hanya pada area foto profil
+            const protectedImage = document.querySelector('.protected-image');
+            if (protectedImage) {
+              protectedImage.addEventListener('contextmenu', event => event.preventDefault());
+              protectedImage.addEventListener('dragstart', event => event.preventDefault());
+            }
           </script>
         </div>
 
@@ -210,6 +205,7 @@ src="https://www.facebook.com/tr?id=2973019166376412&ev=PageView&noscript=1"
               <img src="./assets/retail.jpg" class="img-fluid" alt="Mobile UI of Fixed Asset Opname application" width="500" height="500" />
             </div>
           </div>
+        </article>
       </div>
       <div class="project-wrapper">
         <h2 class="section-title dark-blue-text">Freelance & Personal Projects</h2>
@@ -260,7 +256,7 @@ src="https://www.facebook.com/tr?id=2973019166376412&ev=PageView&noscript=1"
               manage residential administrative tasks, and foster a connected neighborhood environment.
             </p>
             <div class="project-wrapper__text-btns" style="margin-top: 20px;">
-                <a href="#" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--hero cta-btn--projects"><i class="fa-solid fa-play"></i> Watch Video Demo</a>
+                <a href="javascript:openModal('WargaHub — Live Demo', 'A video walkthrough for WargaHub is currently being prepared. Feel free to contact me directly for a live demonstration and technical overview.')" class="cta-btn cta-btn--hero cta-btn--projects"><i class="fa-solid fa-circle-info"></i> Request Demo</a>
             </div>
           </div>
 
@@ -288,7 +284,7 @@ src="https://www.facebook.com/tr?id=2973019166376412&ev=PageView&noscript=1"
               It seamlessly synchronizes with a cloud backend (Supabase) in the background to prevent data loss. Features include budgeting, expense tracking, and real time dashboard analytics.
             </p>
             <div class="project-wrapper__text-btns" style="margin-top: 20px;">
-                <a href="#" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--hero cta-btn--projects"><i class="fa-solid fa-play"></i> Watch Video Demo</a>
+                <a href="javascript:openModal('AdaBudget — Live Demo', 'A video walkthrough for AdaBudget is currently being prepared. Feel free to contact me directly for a live demonstration and technical overview.')" class="cta-btn cta-btn--hero cta-btn--projects"><i class="fa-solid fa-circle-info"></i> Request Demo</a>
             </div>
           </div>
 
@@ -378,43 +374,43 @@ src="https://www.facebook.com/tr?id=2973019166376412&ev=PageView&noscript=1"
       <a href="#hero" class="back-to-top" aria-label="go back to top">
         <i class="fa fa-angle-up fa-2x" aria-hidden="true"></i>
       </a>
+      <h2 class="section-title">Contact</h2>
+
       <div class="social-links">
-        <div class="container">
-          <h2 class="section-title">Contact</h2>
+        <a href="mailto:leonardotatulus04@gmail.com?subject=Ketertarikan%20Pembuatan%20Aplikasi%20%2F%20Website&body=Halo%20Mas%20Leo%2C%0D%0A%0D%0ASaya%20tertarik%20untuk%20berdiskusi%20mengenai%20jasa%20pembuatan%20website%2Faplikasi%20untuk%20bisnis%20saya.%0D%0ABerikut%20detail%20singkatnya%3A%0D%0A-%20Nama%3A%20%0D%0A-%20Perusahaan%2FBisnis%3A%20%0D%0A-%20Kebutuhan%20%28Web%2FMobile%29%3A%20%0D%0A-%20Deskripsi%20Singkat%20Project%3A%20%0D%0A%0D%0AMohon%20info%20untuk%20jadwal%20diskusi%20lebih%20lanjut.%0D%0ATerima%20kasih." aria-label="email" onclick="trackContact('Email - Portfolio Footer')">
+          <i class="fa-solid fa-envelope fa-2x"></i>
+        </a>
 
-          <div class="social-links" style="text-align: center;">
-            <a href="mailto:leonardotatulus04@gmail.com?subject=Ketertarikan%20Pembuatan%20Aplikasi%20%2F%20Website&body=Halo%20Mas%20Leo%2C%0D%0A%0D%0ASaya%20tertarik%20untuk%20berdiskusi%20mengenai%20jasa%20pembuatan%20website%2Faplikasi%20untuk%20bisnis%20saya.%0D%0ABerikut%20detail%20singkatnya%3A%0D%0A-%20Nama%3A%20%0D%0A-%20Perusahaan%2FBisnis%3A%20%0D%0A-%20Kebutuhan%20%28Web%2FMobile%29%3A%20%0D%0A-%20Deskripsi%20Singkat%20Project%3A%20%0D%0A%0D%0AMohon%20info%20untuk%20jadwal%20diskusi%20lebih%20lanjut.%0D%0ATerima%20kasih." aria-label="email">
-              <i class="fa-solid fa-envelope fa-2x"></i>
-            </a>
+        <a href="https://www.instagram.com/leonardotatulus.dev/" target="_blank" rel="noopener noreferrer"
+          aria-label="instagram">
+          <i class="fa-brands fa-instagram fa-2x"></i>
+        </a>
 
-            <a href="https://www.instagram.com/leonardotatulus.dev/" target="_blank" rel="noopener noreferrer"
-              aria-label="instagram">
-              <i class="fa-brands fa-instagram fa-2x"></i>
-            </a>
+        <a href="https://www.linkedin.com/in/leonardotatulus" target="_blank" rel="noopener noreferrer"
+          aria-label="linkedin">
+          <i class="fa-brands fa-linkedin fa-2x"></i>
+        </a>
 
-            <a href="https://www.linkedin.com/in/leonardotatulus" target="_blank" rel="noopener noreferrer"
-              aria-label="linkedin">
-              <i class="fa-brands fa-linkedin fa-2x"></i>
-            </a>
-
-            <a href="https://wa.me/6281918100373" target="_blank" rel="noopener noreferrer" aria-label="whatsapp">
-              <i class="fa-brands fa-whatsapp fa-2x"></i>
-            </a>
-          </div>
-          <hr style="margin-top: 20px; border-color: #eee;" />
-          <p class="footer__text" style="text-align: center; margin-top: 10px;">
-            &copy; <span id="year"></span> - Leonardo Tatulus
-          </p>
-        </div>
+        <a href="https://wa.me/6281918100373" target="_blank" rel="noopener noreferrer" aria-label="whatsapp" onclick="trackContact('WhatsApp - Portfolio Footer')">
+          <i class="fa-brands fa-whatsapp fa-2x"></i>
+        </a>
       </div>
+      <hr class="footer-divider" />
+      <p class="footer__text">
+        &copy; <span id="year"></span> - Leonardo Tatulus
+      </p>
     </div>
   </section>
   <script>
-    document.getElementById("year").textContent = new Date().getFullYear()
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function trackContact(source) {
+      if (typeof fbq === 'function') {
+        fbq('track', 'Contact', { content_name: source });
+      }
+    }
   </script>
-  <!-- Animations -->
-  <script src="./javascript/scrollreveal.min.js"></script>
-  <script type="text/javascript" src="./javascript/scrollveal.js"></script>
+  <!-- Animasi Tilt -->
   <script src="./javascript/vanilla-tilt.min.js"></script>
   <script type="text/javascript" src="./javascript/valtilt.js"></script>
   <script>
@@ -470,7 +466,7 @@ src="https://www.facebook.com/tr?id=2973019166376412&ev=PageView&noscript=1"
       <i class="fa-solid fa-shield-halved modal-icon"></i>
       <h3 class="modal-title" id="modalTitle">Project Title</h3>
       <p class="modal-text" id="modalDesc">Project Description</p>
-      <a href="mailto:leonardo041998@gmail.com?subject=Ketertarikan%20Pembuatan%20Aplikasi%20%2F%20Website&body=Halo%20Mas%20Leo%2C%0D%0A%0D%0ASaya%20tertarik%20untuk%20berdiskusi%20mengenai%20jasa%20pembuatan%20website%2Faplikasi%20untuk%20bisnis%20saya.%0D%0ABerikut%20detail%20singkatnya%3A%0D%0A-%20Nama%3A%20%0D%0A-%20Perusahaan%2FBisnis%3A%20%0D%0A-%20Kebutuhan%20%28Web%2FMobile%29%3A%20%0D%0A-%20Deskripsi%20Singkat%20Project%3A%20%0D%0A%0D%0AMohon%20info%20untuk%20jadwal%20diskusi%20lebih%20lanjut.%0D%0ATerima%20kasih." class="cta-btn cta-btn--hero">Contact Me</a>
+      <a href="mailto:leonardotatulus04@gmail.com?subject=Ketertarikan%20Pembuatan%20Aplikasi%20%2F%20Website&body=Halo%20Mas%20Leo%2C%0D%0A%0D%0ASaya%20tertarik%20untuk%20berdiskusi%20mengenai%20jasa%20pembuatan%20website%2Faplikasi%20untuk%20bisnis%20saya.%0D%0ABerikut%20detail%20singkatnya%3A%0D%0A-%20Nama%3A%20%0D%0A-%20Perusahaan%2FBisnis%3A%20%0D%0A-%20Kebutuhan%20%28Web%2FMobile%29%3A%20%0D%0A-%20Deskripsi%20Singkat%20Project%3A%20%0D%0A%0D%0AMohon%20info%20untuk%20jadwal%20diskusi%20lebih%20lanjut.%0D%0ATerima%20kasih." class="cta-btn cta-btn--hero" onclick="trackContact('Email - Modal Case Study')">Contact Me</a>
     </div>
   </div>
 
@@ -479,17 +475,22 @@ src="https://www.facebook.com/tr?id=2973019166376412&ev=PageView&noscript=1"
       document.getElementById('modalTitle').innerText = title;
       document.getElementById('modalDesc').innerText = desc;
       document.getElementById('projectModal').classList.add('active');
-      document.body.style.overflow = 'hidden'; // Prevent background scrolling
+      document.body.style.overflow = 'hidden';
     }
 
     function closeModal(event) {
-      // Only close if clicking the X or the overlay outside the modal content
       if (event && event.target !== document.getElementById('projectModal') && !event.target.classList.contains('modal-close')) {
         return;
       }
       document.getElementById('projectModal').classList.remove('active');
-      document.body.style.overflow = 'auto'; // Restore scrolling
+      document.body.style.overflow = 'auto';
     }
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        closeModal();
+      }
+    });
   </script>
 </body>
 

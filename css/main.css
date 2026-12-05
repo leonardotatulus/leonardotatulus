@@ -160,6 +160,55 @@ section {
 }
 @keyframes blink { 50% { opacity: 0; } }
 
+.scroll-down-link {
+  position: absolute;
+  left: 50%;
+  bottom: 2.8rem;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.scroll-down {
+  height: 44px;
+  width: 26px;
+  border: 2px solid rgba(148, 163, 184, 0.5);
+  border-radius: 50px;
+  position: relative;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.scroll-down:hover {
+  border-color: var(--accent-cyan);
+}
+
+.scroll-down::before,
+.scroll-down::after {
+  content: "";
+  position: absolute;
+  top: 22%;
+  left: 50%;
+  height: 8px;
+  width: 8px;
+  border: 2px solid var(--accent-cyan);
+  border-top: none;
+  border-left: none;
+  transform: translate(-50%, -100%) rotate(45deg);
+  animation: scroll-down 1.4s ease-in-out infinite;
+}
+
+.scroll-down::after {
+  top: 34%;
+  animation-delay: 0.3s;
+}
+
+@keyframes scroll-down {
+  0% { opacity: 0; }
+  30% { opacity: 1; }
+  60% { opacity: 1; }
+  100% { opacity: 0; top: 82%; }
+}
+
 /* --- BUTTONS --- */
 .cta-btn {
   display: inline-flex;
@@ -386,7 +435,28 @@ h6.project-wrapper__text-title {
 /* --- CONTACT SECTION --- */
 #contact {
   text-align: center;
-  padding-bottom: 10rem;
+  padding-bottom: 8rem;
+}
+
+.back-to-top {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  color: var(--text-muted);
+  margin-bottom: 3rem;
+  transition: all 0.3s ease;
+}
+
+.back-to-top:hover {
+  color: var(--accent-cyan);
+  border-color: rgba(0, 242, 254, 0.45);
+  transform: translateY(-4px);
+  box-shadow: 0 0 15px rgba(0, 242, 254, 0.25);
 }
 
 .contact-wrapper__text {
@@ -399,7 +469,7 @@ h6.project-wrapper__text-title {
   display: flex;
   justify-content: center;
   gap: 3rem;
-  margin-top: 5rem;
+  margin-top: 2rem;
 }
 
 .social-links a {
@@ -412,6 +482,19 @@ h6.project-wrapper__text-title {
   color: var(--accent-cyan);
   transform: translateY(-8px) scale(1.1);
   filter: drop-shadow(0 0 15px rgba(0, 242, 254, 0.6));
+}
+
+.footer-divider {
+  border: none;
+  border-top: 1px solid var(--glass-border);
+  max-width: 420px;
+  margin: 4rem auto 2rem;
+}
+
+.footer__text {
+  color: var(--text-muted);
+  font-size: 1.4rem;
+  text-align: center;
 }
 
 .footer hr {
