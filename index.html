@@ -42,6 +42,15 @@
   <script defer src="./javascript/scrollreveal.min.js"></script>
   <script defer type="text/javascript" src="./javascript/scrollveal.js"></script>
 
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PM8GL3N3RS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PM8GL3N3RS');
+  </script>
+
   <!-- Meta Pixel Code -->
   <script>
     !function(f,b,e,v,n,t,s)
@@ -181,7 +190,7 @@
             Beyond enterprise web platforms, I build custom solutions using <strong>Flutter, React Native, Next.js, Laravel, Node.js</strong>, and SQL or NoSQL databases, including offline first architectures for field and mobile use cases. Outside of enterprise projects, I also build independent products such as neighborhood management apps and personal finance tools utilizing Supabase, Firebase, and local SQLite storage with Drift.
           </p>
           <div class="about-wrapper__cta">
-            <a href="./cv/CV Leonardo Tatulus.pdf" class="cta-btn cta-btn--resume" download>
+            <a href="./cv/CV Leonardo Tatulus.pdf" class="cta-btn cta-btn--resume" download onclick="trackResumeDownload()">
               <i class="fa-solid fa-file-arrow-down"></i> Download Resume
             </a>
             <a href="jasa-pembuatan.html" class="cta-btn cta-btn--projects">
@@ -670,10 +679,25 @@
     // Tahun footer dinamis
     document.getElementById("year").textContent = new Date().getFullYear();
 
-    // Tracking event Meta Pixel
+    // Tracking event Meta Pixel dan Google Analytics 4
     function trackContact(source) {
       if (typeof fbq === 'function') {
         fbq('track', 'Contact', { content_name: source });
+      }
+      if (typeof gtag === 'function') {
+        gtag('event', 'contact_click', {
+          event_category: 'engagement',
+          event_label: source
+        });
+      }
+    }
+
+    function trackResumeDownload() {
+      if (typeof gtag === 'function') {
+        gtag('event', 'resume_download', {
+          event_category: 'engagement',
+          event_label: 'CV Leonardo Tatulus PDF'
+        });
       }
     }
 
