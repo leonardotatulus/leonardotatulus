@@ -731,10 +731,10 @@ img {
   margin-top: 2px;
 }
 
-/* Bagian Rekber Fastwork */
+/* Bagian Rekber Sribu dan Fastwork */
 .rekber-box {
   text-align: center;
-  max-width: 820px;
+  max-width: 960px;
   margin: 0 auto;
 }
 
@@ -748,7 +748,80 @@ img {
 .rekber-desc {
   font-size: 15.5px;
   color: var(--text-muted);
+  max-width: 720px;
+  margin: 0 auto 32px;
+}
+
+.rekber-group {
   margin-bottom: 28px;
+}
+
+.rekber-group:last-child {
+  margin-bottom: 0;
+}
+
+.rekber-group__label {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #475569;
+  margin-bottom: 14px;
+}
+
+.rekber-sribu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  text-align: left;
+}
+
+.sribu-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 20px;
+  border-radius: 14px;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.sribu-card:hover {
+  transform: translateY(-2px);
+  border-color: #f97316;
+  box-shadow: 0 10px 24px rgba(234, 88, 12, 0.14);
+}
+
+.sribu-card__title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.35;
+  margin-bottom: 3px;
+}
+
+.sribu-card__price {
+  font-size: 13px;
+  font-weight: 600;
+  color: #c2410c;
+}
+
+.sribu-card__cta {
+  flex-shrink: 0;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: #ea580c;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.sribu-card:hover .sribu-card__cta {
+  background: #c2410c;
 }
 
 .rekber-buttons {
@@ -931,7 +1004,8 @@ img {
 
   .services-grid,
   .showcase-grid,
-  .pricing-grid {
+  .pricing-grid,
+  .rekber-sribu-grid {
     grid-template-columns: 1fr;
   }
 
@@ -980,6 +1054,16 @@ img {
 
   .final-cta {
     padding: 38px 22px;
+  }
+
+  .sribu-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sribu-card__cta {
+    width: 100%;
+    text-align: center;
   }
 
   .wa-float {
