@@ -731,7 +731,7 @@ img {
   margin-top: 2px;
 }
 
-/* Bagian Rekber Sribu */
+/* Bagian Rekber Sribu dan Fastwork */
 .rekber-box {
   text-align: center;
   max-width: 960px;
@@ -753,7 +753,7 @@ img {
 }
 
 .rekber-group {
-  margin-bottom: 28px;
+  margin-bottom: 32px;
 }
 
 .rekber-group:last-child {
@@ -770,23 +770,28 @@ img {
   margin-bottom: 14px;
 }
 
-.rekber-sribu-grid {
+.rekber-sribu-grid,
+.rekber-fastwork-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 14px;
   text-align: left;
 }
 
-.sribu-card {
+.sribu-card,
+.fastwork-card {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 14px;
   padding: 16px 20px;
   border-radius: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.sribu-card {
   background: #fff7ed;
   border: 1px solid #fed7aa;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .sribu-card:hover {
@@ -795,7 +800,19 @@ img {
   box-shadow: 0 10px 24px rgba(234, 88, 12, 0.14);
 }
 
-.sribu-card__title {
+.fastwork-card {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+}
+
+.fastwork-card:hover {
+  transform: translateY(-2px);
+  border-color: #2563eb;
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.14);
+}
+
+.sribu-card__title,
+.fastwork-card__title {
   font-size: 14.5px;
   font-weight: 700;
   color: var(--text-dark);
@@ -809,19 +826,37 @@ img {
   color: #c2410c;
 }
 
-.sribu-card__cta {
+.fastwork-card__price {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1d4ed8;
+}
+
+.sribu-card__cta,
+.fastwork-card__cta {
   flex-shrink: 0;
   padding: 8px 14px;
   border-radius: 10px;
-  background: #ea580c;
   color: #ffffff;
   font-size: 13px;
   font-weight: 700;
   white-space: nowrap;
 }
 
+.sribu-card__cta {
+  background: #ea580c;
+}
+
 .sribu-card:hover .sribu-card__cta {
   background: #c2410c;
+}
+
+.fastwork-card__cta {
+  background: #2563eb;
+}
+
+.fastwork-card:hover .fastwork-card__cta {
+  background: #1d4ed8;
 }
 
 /* FAQ Accordion */
@@ -984,7 +1019,8 @@ img {
   .services-grid,
   .showcase-grid,
   .pricing-grid,
-  .rekber-sribu-grid {
+  .rekber-sribu-grid,
+  .rekber-fastwork-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1035,12 +1071,14 @@ img {
     padding: 38px 22px;
   }
 
-  .sribu-card {
+  .sribu-card,
+  .fastwork-card {
     flex-direction: column;
     align-items: flex-start;
   }
 
-  .sribu-card__cta {
+  .sribu-card__cta,
+  .fastwork-card__cta {
     width: 100%;
     text-align: center;
   }
